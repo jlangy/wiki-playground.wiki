@@ -1,5 +1,12 @@
+## Markdown collapsible section
 <details>
-  <summary markdown="span">##This is the summary text, click me to expand</summary>
+  <summary>Click to expand!</summary>
+  
+  ## Heading
+  1. Item
+  2. list
+     * Item
+     * Item
 
 ### Why Pathfinder SSO?
 <details>
