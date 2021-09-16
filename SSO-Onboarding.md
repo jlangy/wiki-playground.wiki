@@ -1,12 +1,6 @@
-# Table of contents
-1. [If Your Project Requires only IDIR ](#idir)
-2. [If Your Project Requires only BCeID](#bceid)\
-&nbsp;&nbsp; a) [Make a DevOps Request](#devopsreq)\
-&nbsp;&nbsp; b) [Meet Pathfinder SSO team](#meetpathfinder)\
-&nbsp;&nbsp; c) [Receive client details](#getdetails)\
-&nbsp;&nbsp; d) [Obtain IDIM approval](#idim)
-3. [Start using your client](#startclient)
-4. [Join the Community](#community)
+<details>
+<summary><b>IF YOUR PROJECT REQUIRES ONLY IDIR</b></summary>
+<br>
 
 # Onboarding to the Pathfinder SSO Service
 
@@ -16,7 +10,10 @@ Use the [Pathfinder SSO Client Request Web App](https://bcgov.github.io/sso-requ
 
 The new tool is swiftly adding support for the BCeID request process. The GitHub-based process described below will be deprecated in Fall 2021.
 
-## If Your Project Requires BCeID <a name="bceid"></a>
+<details>
+<summary><b>IF YOUR PROJECT REQUIRES ONLY BCeID</b></summary>
+<br>
+
 
 ### Make a DevOps request <a name="devopsreq"></a>
 Go to the [DevOps Requests Page](https://github.com/BCDevOps/devops-requests/issues) and create a "New Issue" of type "Request for a Pathfinder SSO Client in a standard realm". You will have to fill in a bunch of information and send an email to our team (see details in the issue template).
