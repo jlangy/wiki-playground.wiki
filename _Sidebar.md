@@ -11,5 +11,5 @@
 - [Additional Help](https://github.com/bcgov/ocp-sso/wiki/Additional-Help)
 
 # Quick links
-
-- [Request to remove a duplicate user from Keycloak](https://github.com/bcgov/ocp-sso/wiki/Useful-References)
+&nbsp;&nbsp;To make a configuration change to an existing Pathfinder SSO configuration or to ask for help 
+- [Pathfinder SSO Generic Request](https://github.com/BCDevOps/devops-requests/issues/new?)
