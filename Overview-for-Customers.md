@@ -1,13 +1,4 @@
-<div class="panel panel-info">
-**Note**
-{: .panel-heading}
-<div class="panel-body">
-
-NOTE DESCRIPTION
-
-</div>
-</div
-If you are intending to use the Pathfinder SSO service in order to provide authentication for your application, the User Guide is for you. You are on the first page.
+### Why Pathfinder SSO?<details><summary>Click to expand!</summary>
 
 ### Why Pathfinder SSO?
 <details>
