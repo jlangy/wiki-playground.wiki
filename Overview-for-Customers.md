@@ -19,7 +19,7 @@ It is totally possible for your application to integrate with any or all of the 
 - **Session Management.** Some identity providers don't offer advanced session management capabilities.
 </details>
 
-# Why **NOT** Pathfinder SSO?
+### Why **NOT** Pathfinder SSO?
 <details>
   <summary>Click to expand!</summary>
   
