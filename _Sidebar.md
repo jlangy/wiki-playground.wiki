@@ -1,7 +1,7 @@
 
 # User Guide
 
-- [Overview for Customers](https://github.com/jlangy/wiki-playground/wiki/Overview-for-Customers)
+- [Overview for Customers](https://github.com/jlangy/wiki-playground/wiki/SSO-Pathfinder-WIKI#overview-for-customers)
 - [SSO Onboarding](https://github.com/jlangy/wiki-playground/wiki/SSO-Pathfinder-WIKI#sso-onboarding)
 - [Using Your SSO Client](https://github.com/bcgov/ocp-sso/wiki/Using-Your-SSO-Client)
 - [BC Services Card Integration](https://github.com/bcgov/ocp-sso/wiki/BC-Service-Card-Integration)
