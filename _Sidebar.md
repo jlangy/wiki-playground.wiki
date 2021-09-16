@@ -11,3 +11,5 @@
 - [Additional Help](https://github.com/bcgov/ocp-sso/wiki/Additional-Help)
 
 # Quick links
+
+- [To remove an IDIR or BCeID user when username update causes conflicts Request to remove a duplicate user from Keycloak](https://github.com/bcgov/ocp-sso/wiki/Useful-References)
