@@ -1,7 +1,3 @@
-## Why Pathfinder SSO?
-<details>
-  <summary>Click to expand!</summary>
-
 If you are intending to use the Pathfinder SSO service in order to provide authentication for your application, the User Guide is for you. You are on the first page.
 ## Why Pathfinder SSO?
 <details>
@@ -23,6 +19,7 @@ It is totally possible for your application to integrate with any or all of the 
 - **OIDC protocol.** Where certain identity providers (BCeID in particular) support SAML protocol when used directly, Pathfinder SSO brokers the SAML connection and lets you use OIDC instead. OIDC is more common and simpler to set up in modern programming stacks.
 - **Session Management.** Some identity providers don't offer advanced session management capabilities. 
 
+<!-- blank line -->
 
 ## Why **NOT** Pathfinder SSO?
 <details>
