@@ -37,6 +37,8 @@ It is totally possible for your application to integrate with any or all of the 
 - **BC Services Card Integration Requirements.** Because of the high-security nature of the BC Services Card identity and the private information that is available in the context of a login, BCSC is not allowed to be shared between applications. In a dedicated realm the BCSC integration, once approved and configured by IDIM, can be set up. Since we are not offering dedicated realms at this time, teams that need to integrate with BCSC will need to find another solution (see [BC Services Card Integration](https://github.com/bcgov/ocp-sso/wiki/BC-Service-Card-Integration) for useful advice).
 </details>
 
+![image](https://user-images.githubusercontent.com/87393930/133668448-3c4eaf81-0da1-40a5-84ef-b2f3fd125104.png)
+
 <details>
 <summary><b>WHAT'S CHANGED</b></summary>
 <br>
