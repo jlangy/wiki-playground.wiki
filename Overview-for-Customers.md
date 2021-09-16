@@ -1,4 +1,4 @@
-### Why Pathfinder SSO?<details><summary>Click to expand!</summary>
+### <details><summary>Click to expand!</summary>
 
 ### Why Pathfinder SSO?
 <details>
