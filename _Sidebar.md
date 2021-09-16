@@ -1,6 +1,3 @@
-<!-- blank line -->
-----
-<!-- blank line -->
 
 # User Guide
 
