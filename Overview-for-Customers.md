@@ -3,7 +3,6 @@ If you are intending to use the Pathfinder SSO service in order to provide authe
 <details>
 <summary><b>WHY PATFINDER SSO?</b></summary>
 <br>
-<!-- blank line -->
 
   The Pathfinder SSO service (also known as "KeyCloak" or "RedHat SSO"). Provides a simple way for application development teams to set up login functionality for their app from approved identity providers over a standard, secure protocol.
 
@@ -21,6 +20,7 @@ It is totally possible for your application to integrate with any or all of the 
 - **OIDC protocol.** Where certain identity providers (BCeID in particular) support SAML protocol when used directly, Pathfinder SSO brokers the SAML connection and lets you use OIDC instead. OIDC is more common and simpler to set up in modern programming stacks.
 - **Session Management.** Some identity providers don't offer advanced session management capabilities.
 </details>
+<!-- blank line -->
 
 <details>
 <summary><b>WHY NOT PATFINDER SSO?</b></summary>
