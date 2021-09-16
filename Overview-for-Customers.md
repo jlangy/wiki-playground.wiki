@@ -1,5 +1,3 @@
-![image](https://user-images.githubusercontent.com/87393930/133660499-16eac6de-12d7-477c-a2d2-bf242e3965b3.png)
-<br>
 If you are intending to use the Pathfinder SSO service in order to provide authentication for your application, the User Guide is for you. You are on the first page
 
 <details>
@@ -53,3 +51,5 @@ As of 2021, the Pathfinder SSO service has changed it's service offering. Existi
 ![image](https://user-images.githubusercontent.com/87393930/133659270-afe9347b-f45d-4586-9104-db3fe8ea4e5b.png)
 
 
+![image](https://user-images.githubusercontent.com/87393930/133660499-16eac6de-12d7-477c-a2d2-bf242e3965b3.png)
+<br>
