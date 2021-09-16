@@ -1,7 +1,9 @@
 If you are intending to use the Pathfinder SSO service in order to provide authentication for your application, the User Guide is for you. You are on the first page.
 ## Why Pathfinder SSO?
 <details>
-  <summary>Click to expand!</summary>### <i class="fas fa-puzzle-piece" aria-hidden="true"></i> Puzzle Icon
+  <summary>Click to expand!</summary>
+
+### <i class="fas fa-puzzle-piece" aria-hidden="true"></i> Puzzle Icon
 {: #puzzle}
 
 The Pathfinder SSO service (also known as "KeyCloak" or "RedHat SSO"). Provides a simple way for application development teams to set up login functionality for their app from approved identity providers over a standard, secure protocol.
