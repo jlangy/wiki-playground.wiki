@@ -1,3 +1,7 @@
+<!-- blank line -->
+----
+<!-- blank line -->
+
 # User Guide
 
 - [Overview for Customers](https://github.com/bcgov/ocp-sso/wiki)
