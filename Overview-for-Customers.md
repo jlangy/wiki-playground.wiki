@@ -51,7 +51,7 @@ As of 2021, the Pathfinder SSO service has changed it's service offering. Existi
 ![image](https://user-images.githubusercontent.com/87393930/133659270-afe9347b-f45d-4586-9104-db3fe8ea4e5b.png)
 
 
-<img align="right" width="200" height="200" src="https://user-images.githubusercontent.com/87393930/133660499-16eac6de-12d7-477c-a2d2-bf242e3965b3.png">
+<img align="right" width="500" height="500" src="https://user-images.githubusercontent.com/87393930/133660499-16eac6de-12d7-477c-a2d2-bf242e3965b3.png">
 
 ![image](https://user-images.githubusercontent.com/87393930/133660499-16eac6de-12d7-477c-a2d2-bf242e3965b3.png)
 <br>
