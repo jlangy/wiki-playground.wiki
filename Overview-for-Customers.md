@@ -47,4 +47,5 @@ As of 2021, the Pathfinder SSO service has changed it's service offering. Existi
 
 
 ##   <summary markdown="span">This is the summary text, click me to expand</summary>
-Test emir 
+Test emir
+</details> 
