@@ -1,4 +1,4 @@
-## A collapsible section with markdown
+## Why Pathfinder SSO?
 <details>
   <summary>Click to expand!</summary>
 
