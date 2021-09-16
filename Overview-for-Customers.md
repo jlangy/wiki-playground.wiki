@@ -1,15 +1,7 @@
+If you are intending to use the Pathfinder SSO service in order to provide authentication for your application, the User Guide is for you. You are on the first page.
 ## Why Pathfinder SSO?
 <details>
   <summary>Click to expand!</summary>
-
-1. [Overview](#overview)
-2. [Why Pathfinder SSO](#whypositive)
-3. [Why Not Pathfinder SSO](#whynot)
-4. [What's Changed](#changed)
-
-# Overview for Customers <a name="overview"></a>
-
-If you are intending to use the Pathfinder SSO service in order to provide authentication for your application, the User Guide is for you. You are on the first page.
 
 ## Why Pathfinder SSO? <a name="whypositive"></a>
 
