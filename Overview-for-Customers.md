@@ -19,7 +19,7 @@ It is totally possible for your application to integrate with any or all of the 
 </details>
 
 <details>
-<summary><b>WHY **NOT** PATFINDER SSO?</b></summary>
+<summary><b>WHY NOT PATFINDER SSO?</b></summary>
   
   It is technically possible to integrate directly with the various identity providers instead of using OCP-SSO. Architectural reasons for direct integration include:
 
@@ -29,9 +29,8 @@ It is totally possible for your application to integrate with any or all of the 
 - **BC Services Card Integration Requirements.** Because of the high-security nature of the BC Services Card identity and the private information that is available in the context of a login, BCSC is not allowed to be shared between applications. In a dedicated realm the BCSC integration, once approved and configured by IDIM, can be set up. Since we are not offering dedicated realms at this time, teams that need to integrate with BCSC will need to find another solution (see [BC Services Card Integration](https://github.com/bcgov/ocp-sso/wiki/BC-Service-Card-Integration) for useful advice).
 </details>
 
-### What's Changed?
 <details>
-  <summary>Click to expand!</summary>
+<summary><b>WHAT'S CHANGED</b></summary>
 
 As of 2021, the Pathfinder SSO service has changed it's service offering. Existing customers will not be affected, but new customers will experience a different service offering.
 
