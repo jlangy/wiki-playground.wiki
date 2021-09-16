@@ -3,7 +3,6 @@
 <p align="center">
   <img width="440" height="300" src="https://user-images.githubusercontent.com/87393930/133665297-48c330b5-41dc-466b-b73a-fbe81dbd8662.png">
 </p>
-<br>
 
 ## Overview for Customers
 <details>
