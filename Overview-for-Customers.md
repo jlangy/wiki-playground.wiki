@@ -2,11 +2,21 @@
 <details>
   <summary>Click to expand!</summary>
   
-  ## Heading
-  1. A numbered
-  2. list
-     * With some
-     * Sub bullets
+  The Pathfinder SSO service (also known as "KeyCloak" or "RedHat SSO"). Provides a simple way for application development teams to set up login functionality for their app from approved identity providers over a standard, secure protocol.
+
+An "Identity Provider" is the **holder** of the identity that is used to log in with. The Pathfinder SSO service is **NOT** an identity provider. When a user of your application logs in, they will not be providing credentials to your application directly, or even to the Pathfinder SSO service. They will be logging in directly with the identity provider. That login event is then propagated back to your application in the form of a token that proves that they have logged in correctly.
+
+It is totally possible for your application to integrate with any or all of the identity providers directly instead of using the Pathfinder SSO service. The benefits of using Pathfinder SSO are:
+
+- **Easy setup.** We've made this the #1 feature of this service. You can get your DEV, TEST, and PROD instances running against most of the available identity providers right away. The Pathfinder SSO service already has integrations to the following identity providers: 
+  - IDIR (BC Common Logon Page)
+  - BCeID Basic (BC Common Logon Page) -- Allows login only with BCeID **Basic**
+  - BCeID Business (BC Common Logon Page) -- Allows login only with BCeID **Business**
+  - BCeID Basic & Business(BC Common Logon Page) -- Allows login with BCeID **Basic** or BCeID **Business**
+  - GitHub _only in DEV and TEST environments at this time_
+
+- **OIDC protocol.** Where certain identity providers (BCeID in particular) support SAML protocol when used directly, Pathfinder SSO brokers the SAML connection and lets you use OIDC instead. OIDC is more common and simpler to set up in modern programming stacks.
+- **Session Management.** Some identity providers don't offer advanced session management capabilities.
 </details>
 
 # A collapsible section with markdown
