@@ -1,4 +1,4 @@
-# A collapsible section with markdown
+## A collapsible section with markdown
 <details>
   <summary>Click to expand!</summary>
 
