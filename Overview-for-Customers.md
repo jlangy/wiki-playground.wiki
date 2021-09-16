@@ -23,7 +23,8 @@ It is totally possible for your application to integrate with any or all of the 
 
 <details>
 <summary><b>WHY NOT PATFINDER SSO?</b></summary>
-  
+ <br>
+ 
   It is technically possible to integrate directly with the various identity providers instead of using OCP-SSO. Architectural reasons for direct integration include:
 
 - **High Availability Requirements.** The Pathfinder SSO service has no formal published service level agreements (see [BC Government SSO Service Definition](https://developer.gov.bc.ca/BC-Government-SSO-Service-Definition)). Although there is a dedicated operations team monitoring, patching, and troubleshooting the service, they take weekends off and have not engineered for 99.999% uptime. If you have a mission-critical application, think seriously about whether this service fits into your architecture.
@@ -34,6 +35,7 @@ It is totally possible for your application to integrate with any or all of the 
 
 <details>
 <summary><b>WHAT'S CHANGED</b></summary>
+<br>
 
 As of 2021, the Pathfinder SSO service has changed it's service offering. Existing customers will not be affected, but new customers will experience a different service offering.
 
