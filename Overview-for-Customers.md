@@ -18,9 +18,8 @@ It is totally possible for your application to integrate with any or all of the 
 - **Session Management.** Some identity providers don't offer advanced session management capabilities.
 </details>
 
-### Why **NOT** Pathfinder SSO?
 <details>
-  <summary>Click to expand!</summary>
+<summary><b>WHY **NOT** PATFINDER SSO?</b></summary>
   
   It is technically possible to integrate directly with the various identity providers instead of using OCP-SSO. Architectural reasons for direct integration include:
 
