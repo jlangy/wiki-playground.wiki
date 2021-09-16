@@ -1,9 +1,5 @@
 <details>
-<summary>TITLE</summary>
-
-BODY CONTENT
-
-</details>
+<summary><b>Preview title</b></summary>
 
 ### Why Pathfinder SSO?
 <details>
