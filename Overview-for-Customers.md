@@ -1,4 +1,6 @@
-![image](https://user-images.githubusercontent.com/87393930/133660499-16eac6de-12d7-477c-a2d2-bf242e3965b3.png)If you are intending to use the Pathfinder SSO service in order to provide authentication for your application, the User Guide is for you. You are on the first page
+![image](https://user-images.githubusercontent.com/87393930/133660499-16eac6de-12d7-477c-a2d2-bf242e3965b3.png)
+<br>
+If you are intending to use the Pathfinder SSO service in order to provide authentication for your application, the User Guide is for you. You are on the first page
 
 <details>
 <summary><b>WHY PATFINDER SSO?</b></summary>
