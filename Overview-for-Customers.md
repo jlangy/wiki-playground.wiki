@@ -1,12 +1,9 @@
-## Markdown collapsible section
 <details>
-  <summary>Click to expand!</summary>
-  
-  ## Heading
-  1. Item
-  2. list
-     * Item
-     * Item
+<summary>TITLE</summary>
+
+BODY CONTENT
+
+</details>
 
 ### Why Pathfinder SSO?
 <details>
