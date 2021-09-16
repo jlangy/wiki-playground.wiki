@@ -50,9 +50,6 @@ As of 2021, the Pathfinder SSO service has changed it's service offering. Existi
 * We have removed GitHub as an IDP in the production versions of the standard realms. The IDP is still available in dedicated realms and may return to the standard realms pending security review. GitHub is still available as an IDP in the DEV and TEST versions of the service, for teams that find that useful during development cycles.
 </details>
 
-<!-- blank line -->
-----
-<!-- blank line -->
 
 
 
