@@ -1,3 +1,7 @@
+# A collapsible section with markdown
+<details>
+  <summary>Click to expand!</summary>
+
 1. [Overview](#overview)
 2. [Why Pathfinder SSO](#whypositive)
 3. [Why Not Pathfinder SSO](#whynot)
