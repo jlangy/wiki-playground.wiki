@@ -1,3 +1,4 @@
+<br>
 <details>
 <summary><b>IF YOUR PROJECT REQUIRES ONLY IDIR</b></summary>
 <br>
@@ -77,6 +78,7 @@ In the standard realms that support BCeID there are multiple IDPs (both BCeID an
 If for some reason you want to make sure that your users do NOT have a single sign-on experience, you can force them to re-authenticate according to the OIDC spec at: [3.1.2.3.  Authorization Server Authenticates End-User](https://openid.net/specs/openid-connect-core-1_0.html#Authenticates).
 
 </details>
+<br>
 <br>
 
 <p align="center">
