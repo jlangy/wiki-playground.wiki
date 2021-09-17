@@ -7,3 +7,4 @@ Many development teams have gone through similar processes in exploring Pathfind
 Within RocketChat if you see someone asking questions or have issues for which you may have a solution, please feel free to help out and contribute in RocketChat. We very much appreciate your contributions.
 
 </details>
+![Group 1476](https://user-images.githubusercontent.com/87393930/133836955-41af200f-d0d6-4701-8201-db7b18fd1378.png)
