@@ -60,4 +60,4 @@ As of 2021, the Pathfinder SSO service has changed it's service offering. Existi
 [3]: https://[mail](mailto:bcgov.sso@gov.bc.ca)[email](mailto:bcgov.sso@gov.bc.ca)
 
 
-![Path 6260](https://user-images.githubusercontent.com/87393930/133839906-cebf52a9-7b18-4765-8c12-5dc3413927db.png)
+--------------------
