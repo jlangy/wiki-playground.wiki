@@ -50,8 +50,9 @@ If the service gets to the point where there are "slots" to create new dedicated
 
 Things are always evolving and the BC Government Open Source community is constantly innovating and solving problems together. Don't be afraid to jump into the #SSO RocketChat channel and see what the community recommends if you have an unusual use case or an innovative idea. Thank you for your collaboration!
 
-------------------------------
 
 </details>
+
+----------------------------
 
 ![image](https://user-images.githubusercontent.com/87393930/133848225-13dfcb95-7a2e-46b4-ace7-edc436473905.png)
