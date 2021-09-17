@@ -9,7 +9,8 @@
 - [Handling Authorization](https://github.com/bcgov/ocp-sso/wiki/Handling-Authorization)
 - [Useful References](https://github.com/bcgov/ocp-sso/wiki/Useful-References)
 ----------------------
-- [GET HELP AND ADVICE](https://github.com/jlangy/wiki-playground/wiki/GET-HELP-AND-ADVICE)
+![image](https://user-images.githubusercontent.com/87393930/133805152-bfc688fb-fab2-4d07-be64-7f132a199063.png)
+
 
 
 # Quick links
