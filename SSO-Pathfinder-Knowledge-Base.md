@@ -62,5 +62,4 @@ As of 2021, the Pathfinder SSO service has changed it's service offering. Existi
 [2]: https://chat.developer.gov.bc.ca/channel/sso
 [3]: https://[mail](mailto:bcgov.sso@gov.bc.ca)[email](mailto:bcgov.sso@gov.bc.ca)
 
-
 --------------------
