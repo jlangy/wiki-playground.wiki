@@ -48,7 +48,7 @@ As of 2021, the Pathfinder SSO service has changed it's service offering. Existi
 * We have removed GitHub as an IDP in the production versions of the standard realms. The IDP is still available in dedicated realms and may return to the standard realms pending security review. GitHub is still available as an IDP in the DEV and TEST versions of the service, for teams that find that useful during development cycles.
 </details>
 <p align="center">
-  <img width="440" height="300" src="https://user-images.githubusercontent.com/87393930/133665297-48c330b5-41dc-466b-b73a-fbe81dbd8662.png">
+  <img width="580" height="300" src="https://user-images.githubusercontent.com/87393930/133852085-71fb0c9b-5787-4555-873f-1ca8ba7b5fbd.png">
 </p>
 
 <br>
@@ -63,3 +63,6 @@ As of 2021, the Pathfinder SSO service has changed it's service offering. Existi
 [3]: https://[mail](mailto:bcgov.sso@gov.bc.ca)[email](mailto:bcgov.sso@gov.bc.ca)
 
 --------------------
+
+
+
