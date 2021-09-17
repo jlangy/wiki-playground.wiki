@@ -7,7 +7,7 @@
 - [BC Services Card Integration](https://github.com/jlangy/wiki-playground/wiki/BC-Service-Card-Integration)
 - [Identity Provider Attribute Mapping](https://github.com/jlangy/wiki-playground/wiki/Identity-Provider-Attribute-Mapping)
 - [Handling Authorization](https://github.com/jlangy/wiki-playground/wiki/Handling-Authorization)
-- [Useful References](https://github.com/bcgov/ocp-sso/wiki/Useful-References)
+- [Useful References](https://github.com/jlangy/wiki-playground/wiki/Useful-References)
 # Quick links
 - [Pathfinder SSO Generic Request](https://github.com/BCDevOps/devops-requests/issues/new?) To make a configuration change to an existing Pathfinder SSO configuration or to ask for help 
 - [Request for delete a Pathfinder SSO Realm](https://github.com/BCDevOps/devops-requests/issues/new?assignees=jlangy%2C+junminahn%2C+arcshiftsolutions%2C+zsamji%2C+nvunnamm%2C+ConradBoydElliottGustafson&labels=keycloak-realm%2C+pending%2C+sso&template=keycloak_realm_removal.md&title=)-To delete a set of Pathfinder SSO Realms 
