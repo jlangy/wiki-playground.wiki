@@ -53,6 +53,6 @@ Things are always evolving and the BC Government Open Source community is consta
 
 </details>
 
-----------------------------
-
 ![image](https://user-images.githubusercontent.com/87393930/133848225-13dfcb95-7a2e-46b4-ace7-edc436473905.png)
+
+----------------------------
