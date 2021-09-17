@@ -42,3 +42,7 @@ Many development teams have gone through similar processes in exploring Pathfind
 - The team prefers the channels described above, but if you need to send a message to the team, please email the [Product Owner](mailto:bcgov.sso@gov.bc.ca).
 
 Within RocketChat if you see someone asking questions or have issues for which you may have a solution, please feel free to help out and contribute in RocketChat. We very much appreciate your contributions.
+
+</details>
+
+
