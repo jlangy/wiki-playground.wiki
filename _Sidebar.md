@@ -6,7 +6,7 @@
 - [Using Your SSO Client](https://github.com/jlangy/wiki-playground/wiki/Using-Your-SSO-Client)
 - [BC Services Card Integration](https://github.com/jlangy/wiki-playground/wiki/BC-Service-Card-Integration)
 - [Identity Provider Attribute Mapping](https://github.com/jlangy/wiki-playground/wiki/Identity-Provider-Attribute-Mapping)
-- [Handling Authorization](https://github.com/bcgov/ocp-sso/wiki/Handling-Authorization)
+- [Handling Authorization](https://github.com/jlangy/wiki-playground/wiki/Handling-Authorization)
 - [Useful References](https://github.com/bcgov/ocp-sso/wiki/Useful-References)
 # Quick links
 - [Pathfinder SSO Generic Request](https://github.com/BCDevOps/devops-requests/issues/new?) To make a configuration change to an existing Pathfinder SSO configuration or to ask for help 
