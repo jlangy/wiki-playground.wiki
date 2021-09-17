@@ -17,6 +17,6 @@
 
 <!-- blank line -->
 
-### [![Semantic description of image](https://user-images.githubusercontent.com/87393930/133806785-3433270a-b1c3-4a7f-8b6d-e877442f1bf7.png)][2]
+### _______[![Semantic description of image](https://user-images.githubusercontent.com/87393930/133806785-3433270a-b1c3-4a7f-8b6d-e877442f1bf7.png)][2]
 
 [2]:https://github.com/jlangy/wiki-playground/wiki/GET-HELP-AND-ADVICE
