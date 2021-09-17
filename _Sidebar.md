@@ -3,7 +3,6 @@
 
 - [Home](https://github.com/jlangy/wiki-playground/wiki/SSO-Pathfinder-Knowledge-Base)
 - [SSO Onboarding](https://github.com/jlangy/wiki-playground/wiki/SSO-Onboarding)
-- [Using Your SSO Client](https://github.com/bcgov/ocp-sso/wiki/Using-Your-SSO-Client)
 - [BC Services Card Integration](https://github.com/bcgov/ocp-sso/wiki/BC-Service-Card-Integration)
 - [Identity Provider Attribute Mapping](https://github.com/bcgov/ocp-sso/wiki/Identity-Provider-Attribute-Mapping)
 - [Handling Authorization](https://github.com/bcgov/ocp-sso/wiki/Handling-Authorization)
