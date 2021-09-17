@@ -84,5 +84,3 @@ If for some reason you want to make sure that your users do NOT have a single si
 </p>
 
 
-
-|------------------|
