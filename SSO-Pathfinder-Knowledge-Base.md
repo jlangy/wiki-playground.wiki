@@ -1,9 +1,5 @@
 >If you are intending to use the Pathfinder SSO service in order to provide authentication for your application, the User Guide is for you. You are on the right page
 
-<p align="center">
-  <img width="440" height="300" src="https://user-images.githubusercontent.com/87393930/133665297-48c330b5-41dc-466b-b73a-fbe81dbd8662.png">
-</p>
-
 <details>
 <summary><b>WHY PATFINDER SSO?</b></summary>
 <br>
@@ -50,6 +46,10 @@ As of 2021, the Pathfinder SSO service has changed it's service offering. Existi
 * We have removed GitHub as an IDP in the production versions of the standard realms. The IDP is still available in dedicated realms and may return to the standard realms pending security review. GitHub is still available as an IDP in the DEV and TEST versions of the service, for teams that find that useful during development cycles.
 </details>
 <br>
+
+<p align="center">
+  <img width="440" height="300" src="https://user-images.githubusercontent.com/87393930/133665297-48c330b5-41dc-466b-b73a-fbe81dbd8662.png">
+</p>
 
 
 #### *Have any questions? We would love to here from you.* [![Semantic description of image](https://user-images.githubusercontent.com/87393930/133688357-09f82374-ba18-4402-8089-c0a989dde882.png)][2]   <a href="mailto:bcgov.sso@gov.bc.ca?"><img src="https://user-images.githubusercontent.com/87393930/133690650-b706e658-27bf-4066-92ba-3a7d8a4593ef.png"/></a>
