@@ -10,6 +10,6 @@ Within RocketChat if you see someone asking questions or have issues for which y
 
 </details>
 <p align="Center">
-  <img width="800" height="350" src="https://user-images.githubusercontent.com/87393930/133836955-41af200f-d0d6-4701-8201-db7b18fd1378.png">
+  <img width="800" height="350" src="https://user-images.githubusercontent.com/87393930/134070649-b9ee5e9b-d838-42da-848a-29e89e45d319.png">
 </p>
 
