@@ -62,7 +62,7 @@ If for some reason you want to make sure that your users do NOT have a single si
 
 </details>
 
-<p align="centre">
+<p align="center">
   <img width="300" height="300" src="https://user-images.githubusercontent.com/87393930/133833777-8b99fa68-4893-4d72-b5ed-32c8e8692e7d.png">
 </p>
 
