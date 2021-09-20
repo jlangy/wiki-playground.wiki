@@ -34,10 +34,6 @@ Once you have your client details, you can configure your application to use the
 <br>
 <br>
 
-</details>
-<p align="left">
-  <img width="1000" height="200" src="https://user-images.githubusercontent.com/87393930/134067972-822ed874-40cf-4135-a0ff-98305e725647.png">
-</p>
 
 ----------------------------------
 
