@@ -35,9 +35,10 @@ Once you have your client details, you can configure your application to use the
 <br>
 
 <p align="center">
-  <img width="400" height="300" src="![Group 1465](https://user-images.githubusercontent.com/87393930/134060648-c5c98b54-bf37-4d80-b677-aac40d06b4b0.png)">
+  <img width="400" height="300" src="![Group 1465](https://user-images.githubusercontent.com/87393930/134060903-f7d14783-9243-41dc-b47b-7a907282cc9e.png)">
 </p>
 
+![Group 1465](https://user-images.githubusercontent.com/87393930/134060903-f7d14783-9243-41dc-b47b-7a907282cc9e.png)
 ----------------------------------
 
 
