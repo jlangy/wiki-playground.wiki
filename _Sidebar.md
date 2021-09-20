@@ -1,5 +1,5 @@
 
-# User Guide
+# Getting Stared 
 
 - [Home](https://github.com/jlangy/wiki-playground/wiki/SSO-Pathfinder-Knowledge-Base)
 - [SSO Onboarding](https://github.com/jlangy/wiki-playground/wiki/SSO-Onboarding)
