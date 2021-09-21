@@ -35,7 +35,7 @@ Once you have your client details, you can configure your application to use the
 <br>
 
 </details>
-<p align="right">
+<p align="left">
   <img width="300" height="250" src="https://user-images.githubusercontent.com/87393930/134223934-2b78b0ae-65ff-4d3b-9172-a9a1d332092e.png">
 </p>
 
