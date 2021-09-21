@@ -36,7 +36,7 @@ Once you have your client details, you can configure your application to use the
 
 </details>
 <p align="left">
-  <img width="200" height="200" src="https://user-images.githubusercontent.com/87393930/134060903-f7d14783-9243-41dc-b47b-7a907282cc9e.png">
+  <img width="300" height="300" src="https://user-images.githubusercontent.com/87393930/134060903-f7d14783-9243-41dc-b47b-7a907282cc9e.png">
 </p>
 
 ----------------------------------
