@@ -24,7 +24,7 @@ It is totally possible for your application to integrate with any or all of the 
 </details>
 
 <details>
-<summary><b>WHY NOT PATFINDER SSO?</b></summary>
+<summary><b>WHY NOT PATHFINDER SSO?</b></summary>
  <br>
  
   It is technically possible to integrate directly with the various identity providers instead of using OCP-SSO. Architectural reasons for direct integration include:
